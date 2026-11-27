@@ -654,7 +654,7 @@ Some possible improvements for this project are:
 
 # 👩‍💻 Author
 
-**Amitava Chatterjee**
+**Tuna Santra**
 
 GitHub: **(https://github.com/TunaSantra63/)**
 
