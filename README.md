@@ -651,19 +651,12 @@ Some possible improvements for this project are:
 
 ---
 
-# ⚠️ Disclaimer
-
-This project is created for **educational and demonstration purposes**.
-
-The dataset is synthetically generated and the model is not trained on real food-delivery company data. Therefore, the predictions should not be used for operational, business, financial, or safety-critical decisions.
-
----
 
 # 👩‍💻 Author
 
 **Amitava Chatterjee**
 
-GitHub: **[@cloudsony999](https://github.com/cloudsony999)**
+GitHub: **(https://github.com/TunaSantra63/)**
 
 ---
 
@@ -683,4 +676,4 @@ If you found this project useful or interesting:
 
 ## 📜 License
 
-This project is intended for educational and learning purposes.
+This project is intended for  learning purposes.
